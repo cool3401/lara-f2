@@ -18,7 +18,7 @@
 | 1 | 52396783719 | ❌ cancelled (нет ARM-раннера, 15 мин в очереди) | kread-retry | — | — |
 | 2 | 52399428756 | ❌ «macos-14-us-xl not supported» | + CI Intel-попытка | — | — |
 | 3 | 52399619496 | ✅ success (25 мин) | kread-retry, CI=intel | release-ipa sha256 457d11bf…65896 | **ЭКСПЛОЙТ ПРОШЁЛ** (base 0xfffffff0413f4000, slide 0x3a3f0000, selftest PASS). Screen Time отключён (persist). OTA fail — причина найдена: нет launchd-фолбэка |
-| 4 | 52406498752 | 🔄 in_progress | + OTA launchd-fallback | — | — |
+| 4 | 52406498752 | ✅ success (18 мин) | kread-retry + OTA launchd-fallback | lara-v1.0.40-ipad9-build4.ipa sha256 2216caf2…93e37 | установлена, ждёт теста OTA |
 
 ## Карта отказов на iPad 9 (важно для итераций)
 
