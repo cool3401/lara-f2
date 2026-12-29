@@ -2,6 +2,7 @@
 set -euo pipefail
 
 rm -rf build/
+rm -rf "$PWD/dd"
 mkdir -p build
 
 echo "Build Started!"
@@ -17,6 +18,7 @@ xcodebuild \
   CODE_SIGNING_REQUIRED=NO \
   CODE_SIGN_IDENTITY="" \
   CODE_SIGN_ENTITLEMENTS="Config/lara.entitlements" \
+  -derivedDataPath "$PWD/dd/DerivedData" \
   archive \
   -archivePath "$PWD/build/lara.xcarchive" 2>&1 | xcpretty
 
